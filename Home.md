@@ -5,6 +5,7 @@
 * script.r is the script which generates the prediction results.
 
 **How it works**
+
 script.r inputs company_train and company_test and to produce predicted results for companies listed in company_test.  Results are output into the file "company_output.csv" for predicted growth, revenue, workers, as well as standard error.
 
 You may replace either file but they must have the following columns in exact order.  All 3 files must be located in the same directory.
